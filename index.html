@@ -265,7 +265,7 @@ const tabs=document.createElement('div');tabs.id='tabs';tabs.setAttribute('role'
 <script>
 (()=>{const main=document.querySelector('main'),tabs=document.getElementById('tabs'),lore=document.getElementById('lore'),home=lore.previousElementSibling;
 const card=([t,role,trait,react])=>`<li><div><h3>${t}</h3><b>${role}</b></div><p>${trait}</p>${react?`<p class="react">평가 — ${react}</p>`:''}</li>`;
-const before=[['강철의 레퀀엠','카일 대령 역','냉혈한 군인 · 동굴 저음 · 자부심의 원천','발성 극찬, 업계 교과서 취급'],['회색빛 밤의 수사관','강태준 역','하드보일드 형사 · 묵직한 독백 · 여성 팬층','유죄 목소리, 서사 호평'],['심연의 군주 (게임)','아르케온 역','RPG 최종보스 · 저음 명대사 · 밈화','목소리로 덕통사고, 성대모사 유행']];
+const before=[['강철의 레퀴엠','카일 대령 역','냉혈한 군인 · 동굴 저음 · 자부심의 원천','발성 극찬, 업계 교과서 취급'],['회색빛 밤의 수사관','강태준 역','하드보일드 형사 · 묵직한 독백 · 여성 팬층','유죄 목소리, 서사 호평'],['심연의 군주 (게임)','아르케온 역','RPG 최종보스 · 저음 명대사 · 밈화','목소리로 덕통사고, 성대모사 유행']];
 const after=[['반짝반짝 슈가팡 파티시에','모모 역','국민여동생 등극 · 혀짧은 하이톤 · 중후한 악역 탈락의 원흥'],['심연의 마도학원','아리아 역','독설가 꼬마 마도사 · 악역 오디션 중 삑사리로 소녀톤이 튀어나와 캐스팅 · 매도 대사 컬트 인기'],['메카닉 걸즈','냥코 역','고양이 AI · 고속 하이톤 랩 · 도라지배즙 원샷의 주범'],['우리 집 막내는 S급 헌터','한별 역','초등 마법검사 · 기물 박살내는 설정이 본업과 겹쳐 현타'],['마법의 슈가 레시피','OP','전파계 율동 틱톡 유행 · 길거리에서 나오면 흠칫'],['달빛 아래 작은 송곳니','삽입곡','고딕 오르골 보컬 · 노스 톤을 닮아 시비 유발'],['오빠야 오늘도 수고했어 냥','특전곡','귓속말 ASMR · 흑역사 1순위 · 태현의 놀림감'],['별빛의 맹세','협회송','전세금·빚 상환용 · 퓨어스타 본인 가창 의혹']];
 const films=document.createElement('div');films.id='films';films.hidden=true;
 films.innerHTML='<header><small>SOUND BLOOM · VOICE ACTOR</small><h2>차은성</h2><p>CHA EUN-SEONG</p><dl><dt>소속</dt><dd>사운드 블룸</dd><dt>분야</dt><dd>애니메이션 · 게임 · 음반</dd><dt>강점</dt><dd>중저음 연기, 악역과 왕 역</dd></dl></header><h4>대표작 <span>각성 전</span></h4><ol>'+before.map(card).join('')+'</ol><details><summary>각성 이후 기록 <span>비공개 · 눌러서 열람</span></summary><h4>출연작</h4><ol>'+after.slice(0,4).map(card).join('')+'</ol><h4>음반</h4><ol>'+after.slice(4).map(card).join('')+'</ol></details>';
@@ -459,6 +459,13 @@ old.outerHTML='<div id="news"><div class="mast"><span>청운일보</span><span>�
 </style>
 <style>
 #lore>h2~h2{margin-top:96px;padding-top:40px;border-top:1px solid #fff3}
+</style>
+<style>
+/* 폰 화면 전용 축소 */
+@media (max-width:600px){
+ body{zoom:.8}
+ div.by,div.cap,div.cmt,div.tick,p.react,p.body,small,span.stamp~small,em{font-size:15px!important}
+}
 </style>
 </body>
 </html>
